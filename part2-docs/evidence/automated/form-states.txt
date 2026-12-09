@@ -1,0 +1,19 @@
+Contact form tests (DoD-26, 43)
+Generated: 2026-12-06 15:15
+Tool: own Playwright script design/source/qa_behaviour.py; mock endpoint = src/server.py
+
+PASS Empty submit: nothing sent
+PASS Empty submit: error summary visible and focused
+PASS Error summary lists 6 problems with links – There is a problem | Enter your name (at least 2 characters). | Enter an e-mail address in the form name@example.com. | Choose the month you plan to travel. | Enter a whole number of travellers from 1
+PASS Fields marked aria-invalid and linked to error text via aria-describedby
+PASS Summary link moves focus to the field
+PASS Invalid e-mail and short message flagged, valid fields kept
+PASS Valid submit: POST with JSON body to /api/mock/enquiries – {"name":"Test Person","email":"student@example.com","month":"July","group":3,"interest":"Landscapes and valleys","message":"Hello, a trip question."}
+PASS JSON body fields – ['email', 'group', 'interest', 'message', 'month', 'name']
+PASS Success message announced (role=status) from mock server – Thank you. The mock server accepted your enquiry (demo only, nothing is stored).
+PASS Form cleared after success
+PASS Server error (HTTP 500): error message shown, entered data kept – Your enquiry could not be sent (Request failed with status 500). Your entries are still in the form; please try again.
+PASS Static hosting (HTTP 405): success simulated and labelled as simulated – Thank you. Demo only: no server received this, the success was simulated in your browser.
+PASS Network failure: error message, data kept
+PASS Mock server: valid JSON -> 201, invalid JSON -> 400, missing fields -> 422
+

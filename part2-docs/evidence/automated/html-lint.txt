@@ -1,0 +1,21 @@
+HTML structure lint (DoD-03, 04, 24, 25, 61, 71)
+Generated: 2026-12-06 15:32
+Tool: own script design/source/qa.py (not an official validator)
+
+index.html: OK
+destinations.html: OK
+culture.html: OK
+adventure.html: OK
+plan.html: OK
+routes.html: OK
+seasons.html: OK
+safety.html: OK
+contact.html: OK
+trip.html: OK
+destination-neelum.html: OK
+destination-baboon.html: OK
+destination-ratti.html: OK
+destination-sharda.html: OK
+destination-taobut.html: OK
+destination-arang.html: OK
+destination-loc.html: OK

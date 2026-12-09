@@ -1,0 +1,92 @@
+Keyboard focus order and visibility (DoD-21)
+Generated: 2026-12-06 15:32
+Tool: own script design/source/qa.py (not an official validator)
+
+index.html @1280: 66 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+destinations.html @1280: 53 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+culture.html @1280: 36 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+adventure.html @1280: 38 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+plan.html @1280: 36 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+routes.html @1280: 35 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+seasons.html @1280: 45 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+safety.html @1280: 37 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+contact.html @1280: 39 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+trip.html @1280: 43 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+destination-neelum.html @1280: 40 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+destination-baboon.html @1280: 40 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+destination-ratti.html @1280: 40 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+destination-sharda.html @1280: 40 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+destination-taobut.html @1280: 40 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+destination-arang.html @1280: 40 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+destination-loc.html @1280: 40 focus stops, first 6: a "Skip to main content" > a "Discover Kashmir
+TOUR PLANNE" > a "Home" > a "Destinations" > a "Culture" > a "Adventure"
+@1280: 708 focus stops checked, problems: 0
+index.html @360: 58 focus stops, first 6: button "Menu" > input#hero-q "" > button "Find places" > a "Valleys" > a "Lakes" > a "Villages"
+destinations.html @360: 45 focus stops, first 6: button "Menu" > a "Home" > input#destination-search "" > select#sort "Name (A–Z)
+Type
+Easiest firs" > button "All" > button "Valleys"
+culture.html @360: 28 focus stops, first 6: button "Menu" > a "Home" > a "Sharda Peeth
+– Read about th" > a "Traditional food
+– Read more" > a "Handicrafts & traditions
+– R" > a "Visitor information
+→"
+adventure.html @360: 30 focus stops, first 6: button "Menu" > a "Home" > a "Hiking & trekking
+– Safety g" > a "Camping
+– Safety guidance" > a "Photography
+– See Ratti Gali" > a "Seasonal experiences
+– Seaso"
+plan.html @360: 28 focus stops, first 6: button "Menu" > a "Home" > a "Routes & transport
+– Routes " > a "Seasonal planning
+– Seasonal" > a "Safety & permits
+– Safety & " > a "Open My Trip
+→"
+routes.html @360: 27 focus stops, first 6: button "Menu" > a "Home" > a "Plan Your Trip" > a "destinations list" > a "My Trip" > a "emergency planning"
+seasons.html @360: 37 focus stops, first 6: button "Menu" > a "Home" > a "Plan Your Trip" > button "Jan
+uary" > button "Feb
+ruary" > button "Mar
+ch"
+safety.html @360: 29 focus stops, first 6: button "Menu" > a "Home" > a "Plan Your Trip" > summary "Check access and permits" > summary "Prepare for mountain weather" > summary "Respect local communities an"
+contact.html @360: 31 focus stops, first 6: button "Menu" > a "Home" > input#name "" > input#email "" > select#month "Choose a month
+January
+Febru" > input#group ""
+trip.html @360: 35 focus stops, first 6: button "Menu" > a "Home" > a "Browse destinations" > select#t-month "Not decided
+January
+February" > input#pack-0 "on" > input#pack-1 "on"
+destination-neelum.html @360: 32 focus stops, first 6: button "Menu" > a "Home" > a "Destinations" > button "♡
+Save
+neelum to My Trip" > button "" > button ""
+destination-baboon.html @360: 32 focus stops, first 6: button "Menu" > a "Home" > a "Destinations" > button "♡
+Save
+baboon to My Trip" > button "" > button ""
+destination-ratti.html @360: 32 focus stops, first 6: button "Menu" > a "Home" > a "Destinations" > button "♡
+Save
+ratti to My Trip" > button "" > button ""
+destination-sharda.html @360: 32 focus stops, first 6: button "Menu" > a "Home" > a "Destinations" > button "♡
+Save
+sharda to My Trip" > button "" > button ""
+destination-taobut.html @360: 32 focus stops, first 6: button "Menu" > a "Home" > a "Destinations" > button "♡
+Save
+taobut to My Trip" > button "" > button ""
+destination-arang.html @360: 32 focus stops, first 6: button "Menu" > a "Home" > a "Destinations" > button "♡
+Save
+arang to My Trip" > button "" > button ""
+destination-loc.html @360: 32 focus stops, first 6: button "Menu" > a "Home" > a "Destinations" > button "♡
+Save
+loc to My Trip" > button "" > button ""
+@360: 572 focus stops checked, problems: 0

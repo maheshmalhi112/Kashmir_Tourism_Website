@@ -1,0 +1,39 @@
+Page weight: HTML + CSS + JS (uncompressed bytes) (DoD-60, 63, 64)
+Generated: 2026-12-06 15:32
+Tool: own script design/source/qa.py (not an official validator)
+
+css/style.css: 34298 B
+js/config.js: 1137 B
+js/data.js: 1015 B
+js/lib/dom.js: 1343 B
+js/lib/http.js: 1427 B
+js/lib/months.js: 1955 B
+js/lib/storage.js: 490 B
+js/main.js: 690 B
+js/nav.js: 1113 B
+js/pages/contact.js: 3815 B
+js/pages/destination.js: 2395 B
+js/pages/destinations.js: 4650 B
+js/pages/home.js: 2061 B
+js/pages/seasons.js: 98 B
+js/pages/trip.js: 6072 B
+js/trip.js: 2643 B
+All JavaScript together: 30904 B (no libraries, no web fonts)
+index.html total (HTML+CSS+all JS): 86029 B = 84.0 KB -> OK < 100 KB
+destinations.html total (HTML+CSS+all JS): 75229 B = 73.5 KB -> OK < 100 KB
+culture.html total (HTML+CSS+all JS): 77765 B = 75.9 KB -> OK < 100 KB
+adventure.html total (HTML+CSS+all JS): 78848 B = 77.0 KB -> OK < 100 KB
+plan.html total (HTML+CSS+all JS): 77303 B = 75.5 KB -> OK < 100 KB
+routes.html total (HTML+CSS+all JS): 73535 B = 71.8 KB -> OK < 100 KB
+seasons.html total (HTML+CSS+all JS): 74618 B = 72.9 KB -> OK < 100 KB
+safety.html total (HTML+CSS+all JS): 73979 B = 72.2 KB -> OK < 100 KB
+contact.html total (HTML+CSS+all JS): 76584 B = 74.8 KB -> OK < 100 KB
+trip.html total (HTML+CSS+all JS): 73922 B = 72.2 KB -> OK < 100 KB
+destination-neelum.html total (HTML+CSS+all JS): 78882 B = 77.0 KB -> OK < 100 KB
+destination-baboon.html total (HTML+CSS+all JS): 78672 B = 76.8 KB -> OK < 100 KB
+destination-ratti.html total (HTML+CSS+all JS): 78717 B = 76.9 KB -> OK < 100 KB
+destination-sharda.html total (HTML+CSS+all JS): 78741 B = 76.9 KB -> OK < 100 KB
+destination-taobut.html total (HTML+CSS+all JS): 78615 B = 76.8 KB -> OK < 100 KB
+destination-arang.html total (HTML+CSS+all JS): 78497 B = 76.7 KB -> OK < 100 KB
+destination-loc.html total (HTML+CSS+all JS): 78633 B = 76.8 KB -> OK < 100 KB
+Image files: 258; largest: slide-neelum-1600.webp (421606 B)

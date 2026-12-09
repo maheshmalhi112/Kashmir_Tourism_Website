@@ -1,0 +1,21 @@
+Network requests per page (DoD-40, 44)
+Generated: 2026-12-06 15:32
+Tool: own script design/source/qa.py (not an official validator)
+
+index.html: 26 requests; third-party: 0; json/data: data/destinations.json | images: avif
+destinations.html: 19 requests; third-party: 0; json/data: data/destinations.json | images: avif
+culture.html: 13 requests; third-party: 0; json/data:  | images: avif
+adventure.html: 16 requests; third-party: 0; json/data:  | images: avif
+plan.html: 13 requests; third-party: 0; json/data:  | images: avif
+routes.html: 10 requests; third-party: 0; json/data:  | images: avif
+seasons.html: 15 requests; third-party: 0; json/data: data/destinations.json | images: avif
+safety.html: 10 requests; third-party: 0; json/data:  | images: avif
+contact.html: 13 requests; third-party: 0; json/data:  | images: avif
+trip.html: 15 requests; third-party: 0; json/data: data/destinations.json | images: avif
+destination-neelum.html: 20 requests; third-party: 0; json/data: data/destinations.json | images: avif, webp
+destination-baboon.html: 20 requests; third-party: 0; json/data: data/destinations.json | images: avif, webp
+destination-ratti.html: 20 requests; third-party: 0; json/data: data/destinations.json | images: avif, webp
+destination-sharda.html: 20 requests; third-party: 0; json/data: data/destinations.json | images: avif, webp
+destination-taobut.html: 20 requests; third-party: 0; json/data: data/destinations.json | images: avif, webp
+destination-arang.html: 20 requests; third-party: 0; json/data: data/destinations.json | images: avif, webp
+destination-loc.html: 20 requests; third-party: 0; json/data: data/destinations.json | images: avif, webp

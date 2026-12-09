@@ -1,0 +1,22 @@
+Wording checks (DoD-90, DoD-91)
+Generated: 2026-12-06 15:34
+Tool: own script design/source/qa.py (not an official validator)
+
+index.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+destinations.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+culture.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+adventure.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+plan.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+routes.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+seasons.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+safety.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+contact.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+trip.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+destination-neelum.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+destination-baboon.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+destination-ratti.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+destination-sharda.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+destination-taobut.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+destination-arang.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+destination-loc.html: "prototype" absent -> OK | picture-source statement present (footer: collected from public web pages, credit to photographers) -> OK | no claim of "computer-generated" images -> OK
+plan.html: sources and image credits section present -> OK

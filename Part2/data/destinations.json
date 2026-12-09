@@ -1,0 +1,302 @@
+{
+ "version": "2.0",
+ "note": "Short editorial texts written by the project authors with AI help for a teaching project; pictures are photographs collected by the authors from public web pages for this teaching project (see design/ASSETS.md). Not checked against official tourism sources.",
+ "destinations": [
+  {
+   "id": "neelum",
+   "name": "Neelum Valley",
+   "category": "Valley",
+   "categoryLabel": "Valley",
+   "summary": "A scenic corridor of rivers, forests and villages.",
+   "details": "Neelum Valley follows the Neelum River through forested slopes and small settlements. It is the starting point for many of the other places on this site. Road conditions and access rules can change, so plan each leg of the journey separately.",
+   "season": "Usually easiest from late spring to early autumn; check conditions before travel.",
+   "access": "Road access with local checkpoints; confirm requirements locally.",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "difficulty": "Easy",
+   "duration": "2–4 days",
+   "region": "Neelum Valley",
+   "highlights": [
+    "River and forest scenery along the valley road",
+    "Small settlements and roadside tea stops",
+    "A base for side trips to lakes, meadows and heritage sites"
+   ],
+   "tips": [
+    "Plan each leg separately and allow extra time for slow mountain roads.",
+    "Carry a paper or offline map; mobile coverage is patchy.",
+    "Check checkpoint and permit requirements locally before you set out."
+   ],
+   "image": "neelum",
+   "gallery": [
+    "neelum",
+    "neelum-b",
+    "neelum-c"
+   ],
+   "alt": "Neelum River running through a valley in autumn, with orange and yellow trees on the slopes",
+   "galleryAlt": [
+    "Neelum River running through a valley in autumn, with orange and yellow trees on the slopes",
+    "Turquoise Neelum River flowing between pine forest and a rocky bank",
+    "Wooden houses and a dirt path in a green meadow below forested hills in Neelum Valley"
+   ]
+  },
+  {
+   "id": "baboon",
+   "name": "Baboon Valley",
+   "category": "Valley",
+   "categoryLabel": "Valley",
+   "summary": "High-altitude meadows and mountain viewpoints; access is seasonal.",
+   "details": "A high meadow area surrounded by pine forest and distant peaks. Access depends on the season and on local conditions, and higher ground can be affected by snow and rain for much of the year.",
+   "season": "Mainly summer; snow can limit access outside it.",
+   "access": "Seasonal; ask local guides about the current track conditions.",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "difficulty": "Moderate",
+   "duration": "1 day",
+   "region": "Neelum Valley",
+   "highlights": [
+    "Open alpine meadow with wildflowers in summer",
+    "Pine forest edges and mountain viewpoints",
+    "Quiet walking away from the main road"
+   ],
+   "tips": [
+    "Go with a local guide who knows the current track condition.",
+    "Weather can turn quickly; carry a waterproof layer.",
+    "Leave meadows as you found them: keep to existing paths."
+   ],
+   "image": "baboon",
+   "gallery": [
+    "baboon",
+    "baboon-b",
+    "baboon-c"
+   ],
+   "alt": "A green alpine meadow with a winding track and patches of snow under cloud in Baboon Valley",
+   "galleryAlt": [
+    "A green alpine meadow with a winding track and patches of snow under cloud in Baboon Valley",
+    "Snow-streaked peaks above a high green meadow with a few huts",
+    "Heavy clouds over a grassy ridge and distant mountains"
+   ]
+  },
+  {
+   "id": "ratti",
+   "name": "Ratti Gali Lake",
+   "category": "Lake",
+   "categoryLabel": "Lake",
+   "summary": "Alpine scenery and mountain routes; check local access before travel.",
+   "details": "An alpine lake set among mountain ridges, usually reached by a seasonal route with a final stretch on foot. Water and weather conditions change quickly at altitude.",
+   "season": "Summer is the usual visiting window; route conditions vary year to year.",
+   "access": "Seasonal mountain route; check local access before travel.",
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "difficulty": "Demanding",
+   "duration": "1–2 days",
+   "region": "Neelum Valley",
+   "highlights": [
+    "Mirror-like alpine lake framed by ridges",
+    "A long approach that rewards early starts",
+    "Good light for photography in the morning"
+   ],
+   "tips": [
+    "Start early and plan to be off the mountain before dark.",
+    "Fitness and sturdy footwear matter: the last stretch is on foot.",
+    "Ask locally whether the route is open; it can close after snow or rain."
+   ],
+   "image": "ratti",
+   "gallery": [
+    "ratti",
+    "ratti-b",
+    "ratti-c"
+   ],
+   "alt": "Ratti Gali Lake: turquoise water below a steep, glacier-streaked mountain wall",
+   "galleryAlt": [
+    "Ratti Gali Lake: turquoise water below a steep, glacier-streaked mountain wall",
+    "Deep blue Ratti Gali Lake under a cloud-flecked sky with snow on the far shore",
+    "Pink wildflowers on the shore of Ratti Gali Lake with a hiker resting on the slope"
+   ]
+  },
+  {
+   "id": "sharda",
+   "name": "Sharda",
+   "category": "Heritage",
+   "categoryLabel": "Heritage",
+   "summary": "Historic settlement and the Sharda Peeth archaeological site.",
+   "details": "Sharda is known for the ruins of Sharda Peeth, a historic site associated with learning and scholarship. Visit with respect for the site and the people who live nearby, and follow the guidance of local authorities.",
+   "season": "Open-air site; weather affects the visit more than opening times.",
+   "access": "Road access from the valley; confirm requirements locally.",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "difficulty": "Easy",
+   "duration": "Half day",
+   "region": "Neelum Valley",
+   "highlights": [
+    "Ruins of a historic centre of learning",
+    "Stone architecture set in the river valley",
+    "A good stop to learn about regional history"
+   ],
+   "tips": [
+    "Treat the site with respect: do not climb or remove anything.",
+    "Ask before photographing people.",
+    "Combine with a valley drive; confirm access with local authorities first."
+   ],
+   "image": "sharda",
+   "gallery": [
+    "sharda",
+    "sharda-b",
+    "sharda-c"
+   ],
+   "alt": "The stone ruins of Sharda Peeth in golden evening light with forested mountains behind",
+   "galleryAlt": [
+    "The stone ruins of Sharda Peeth in golden evening light with forested mountains behind",
+    "Front view of the Sharda Peeth ruins with stone steps and a village in the background",
+    "Weathered stone towers of Sharda Peeth with pines and a snowy peak behind"
+   ]
+  },
+  {
+   "id": "taobut",
+   "name": "Taobut",
+   "category": "Village",
+   "categoryLabel": "Village",
+   "summary": "Remote mountain village with striking valley scenery.",
+   "details": "A remote village on a mountain slope in the upper valley. Services are limited, so travellers should arrange stays and supplies in advance and respect the privacy of residents.",
+   "season": "Best planned for the warmer months; winter access can be difficult.",
+   "access": "Remote; limited services. Some areas nearby are restricted.",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "difficulty": "Moderate",
+   "duration": "1–2 days",
+   "region": "Upper Neelum Valley",
+   "highlights": [
+    "Terraced slopes and traditional village life",
+    "Long views along the upper valley",
+    "Quiet evenings with few visitors"
+   ],
+   "tips": [
+    "Arrange accommodation and supplies before you arrive.",
+    "Respect residents' privacy; ask before taking photographs.",
+    "Some nearby areas are restricted: stay within permitted areas."
+   ],
+   "image": "taobut",
+   "gallery": [
+    "taobut",
+    "taobut-b",
+    "taobut-c"
+   ],
+   "alt": "Wooden houses on the bank of the fast Neelum River near Taobat, with a mountain behind",
+   "galleryAlt": [
+    "Wooden houses on the bank of the fast Neelum River near Taobat, with a mountain behind",
+    "Aerial view of Taobat village on a green hillside beside a river in warm sunlight",
+    "Close view of wooden riverside houses and rapids near Taobat"
+   ]
+  },
+  {
+   "id": "arang",
+   "name": "Arang Kel",
+   "category": "Village",
+   "categoryLabel": "Village",
+   "summary": "Hillside meadows and walking routes near Kel.",
+   "details": "A hilltop village above green meadows, reached by a walking route from the road near Kel. Wear suitable footwear, carry water and keep to the marked paths.",
+   "season": "Mostly late spring to autumn; check weather before setting out.",
+   "access": "On foot from the road head; allow extra time for the climb.",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "difficulty": "Moderate",
+   "duration": "1 day",
+   "region": "Neelum Valley",
+   "highlights": [
+    "Green meadows and wooden huts on a hilltop",
+    "A walking approach through forest and open slopes",
+    "Wide views over the valley"
+   ],
+   "tips": [
+    "Wear suitable footwear and carry water.",
+    "Allow extra time for the climb and the way back.",
+    "Keep to marked paths and take your litter with you."
+   ],
+   "image": "arang",
+   "gallery": [
+    "arang",
+    "arang-b",
+    "arang-c"
+   ],
+   "alt": "Colourful wooden houses at Arang Kel with snow-covered peaks behind",
+   "galleryAlt": [
+    "Colourful wooden houses at Arang Kel with snow-covered peaks behind",
+    "Wooden cabins in golden cornfields below a green mountain slope at Arang Kel",
+    "A green meadow at Arang Kel with wooden houses, a green-roofed mosque and snowy mountains behind"
+   ]
+  },
+  {
+   "id": "loc",
+   "name": "LOC Viewpoints",
+   "category": "Viewpoint",
+   "categoryLabel": "Viewpoint",
+   "summary": "Only visit officially permitted areas; restrictions may change.",
+   "details": "Some viewpoints in the valley overlook the Line of Control. Access is restricted and can change at short notice. Only visit areas that are officially open and follow all local instructions.",
+   "season": "Restrictions apply all year; they can change without notice.",
+   "access": "Restricted: visit only officially permitted areas.",
+   "months": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "difficulty": "Easy",
+   "duration": "Short stop",
+   "region": "Neelum Valley",
+   "highlights": [
+    "Open valley views from designated viewpoints",
+    "A place to understand the region's geography",
+    "Best seen in clear weather"
+   ],
+   "tips": [
+    "Visit only areas that are officially open.",
+    "Follow every local instruction and do not photograph restricted sites.",
+    "Conditions can change at short notice: check locally on the day."
+   ],
+   "image": "loc",
+   "gallery": [
+    "loc",
+    "loc-b",
+    "loc-c"
+   ],
+   "alt": "A river valley seen from above with terraced green fields and golden-lit mountains",
+   "galleryAlt": [
+    "A river valley seen from above with terraced green fields and golden-lit mountains",
+    "A wide river bending around green fields and village houses, seen from a viewpoint",
+    "Aerial view of a village by a river bend with fields and pine trees"
+   ]
+  }
+ ]
+}
