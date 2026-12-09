@@ -1,0 +1,20 @@
+Extra checks (v2.5)
+Tool: own script design/source/qa_extra.py (not an official validator)
+
+zoom200 index: viewport 640, scrollWidth 640 -> OK no horizontal scroll
+zoom200 destinations: viewport 640, scrollWidth 640 -> OK no horizontal scroll
+zoom200 trip: viewport 640, scrollWidth 640 -> OK no horizontal scroll
+zoom400 index: viewport 320, scrollWidth 320 -> OK no horizontal scroll
+zoom400 destinations: viewport 320, scrollWidth 320 -> OK no horizontal scroll
+zoom400 trip: viewport 320, scrollWidth 320 -> OK no horizontal scroll
+keyboard: focus after 3 Tab on home -> <a href="index.html" aria-current="page">Home</a>
+keyboard: first Tab stop -> Skip to main content
+slider: 7 slides; pause button label after click: Play slideshow
+slider: dot 4 shows -> Sharda
+hero search "lake": 1 result card(s) -> Ratti Gali Lake
+, Lake – read more
+lightbox open: True
+lightbox closed with Esc: True
+trip: packing list Jan vs Jul differ -> True
+trip: days/travellers fields present -> False
+console errors during these tests: none

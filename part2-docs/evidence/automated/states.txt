@@ -1,0 +1,48 @@
+Behaviour tests: data states, sort, My Trip, lightbox, month finder, menu, reduced motion (DoD-27, 29, 40, 41, 80+)
+Generated: 2026-12-06 15:15
+Tool: own Playwright script design/source/qa_behaviour.py
+
+PASS Normal: 7 cards built from data/destinations.json
+PASS Normal: fetch request to data/destinations.json was made
+PASS Normal: status region announces count – 7 destinations shown
+PASS Status region has role=status
+PASS Filter Villages: 2 cards, chip aria-pressed=true – 2 destinations shown
+PASS Search "lake": 1 card – 1 destination shown
+PASS Empty state: message shown and announced
+PASS Sort "Easiest first": first card is an Easy place – loc
+PASS Save to My Trip: buttons aria-pressed=true and header badge shows 2
+PASS Save announces in the live region – Neelum Valley added to My Trip. 2 saved.
+PASS My Trip persists after reload (localStorage)
+PASS Trip page lists the 2 saved places and one plan day per place; only the month setting is offered (no days, no travellers) – Day 1: LOC Viewpoints | Day 2: Neelum Valley
+PASS Choosing July adds the warm packing items; January adds the cold ones
+PASS Reorder: first place moves down – ['LOC Viewpoints', 'Neelum Valley']
+PASS Remove: one place left, badge 1
+PASS Clear all: empty state shown, tools hidden, badge hidden
+PASS Detail page: JSON-LD TouristAttraction + h1 + save button
+PASS Lightbox opens as modal with focus inside and an accessible name
+PASS Lightbox: ArrowRight shows photo 2 of 3 – Photo 2 of 3. Deep blue Ratti Gali Lake 
+PASS Escape closes lightbox and focus returns to the thumbnail
+PASS Related places: 3 mini cards linking to detail pages
+PASS Month finder (July): places listed, status announced – 7 places suit July.
+PASS Month finder (January): honest empty message
+PASS Hero search opens Destinations filtered by the query (3 places mention villages)
+PASS Home: 3 stat tiles, no Accessible tile; valley buttons still present
+PASS Hero slider: 7 slides (one per destination), first visible, slider bar shown
+PASS Hero slider advances after about 6 s and the caption link follows – Ratti Gali Lake -> Arang Kel
+PASS Pause slideshow stops the slider (WCAG 2.2.2)
+PASS Picture dots jump to a slide (4th = Sharda) – Sharda
+PASS Reduced motion: slider does not start automatically (button offers Play)
+PASS Gallery page removed: no link to gallery.html on Home
+PASS Mobile: menu closed at start, nav hidden
+PASS Mobile: Menu button opens nav, aria-expanded=true
+PASS Mobile: Escape closes menu and returns focus to button
+PASS Desktop 1280: Menu button hidden, links inline
+PASS prefers-reduced-motion: transitions off – 0s
+PASS Loading state visible while waiting
+PASS Loading state replaced by list after response
+PASS Error state: message + retry button, rest of page works – Check your connection and try again. (Request failed with status 500)
+PASS Retry loads the list
+PASS Empty data: empty state shown
+PASS Invalid JSON handled as error state – Check your connection and try again. (The response was not valid JSON.)
+
+Result: 56 of 56 checks passed (states + form)

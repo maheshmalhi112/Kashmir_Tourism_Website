@@ -1,0 +1,13 @@
+JavaScript switched off (DoD-92)
+Generated: 2026-12-06 15:15
+Tool: own Playwright script design/source/qa_behaviour.py (javaScriptEnabled=False)
+
+PASS index.html: nav links visible=True, one h1=True, Menu button hidden=True
+PASS destinations.html: nav links visible=True, one h1=True, Menu button hidden=True | fallback links to the 7 places: in noscript
+PASS destination-ratti.html: nav links visible=True, one h1=True, Menu button hidden=True
+PASS trip.html: nav links visible=True, one h1=True, Menu button hidden=True
+PASS seasons.html: nav links visible=True, one h1=True, Menu button hidden=True
+PASS contact.html: nav links visible=True, one h1=True, Menu button hidden=True
+PASS safety.html: nav links visible=True, one h1=True, Menu button hidden=True
+PASS destination page content (highlights, tips, facts) readable without JavaScript
+NOTE destinations list, trip planner, month finder and the contact form need JavaScript; each page says so in a <noscript> message (the list gives links to the seven destination pages).

@@ -1,0 +1,103 @@
+Interactive target size (DoD-23): minimum 44x44 CSS px for stand-alone controls; WCAG 2.5.8 minimum 24x24 (inline text links in a sentence are exempt)
+Generated: 2026-12-06 15:32
+Tool: own script design/source/qa.py (not an official validator)
+
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @360: a "Arang Kel
+, Village – read" 91x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @360: a "Baboon Valley
+, Valley – r" 133x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @360: a "LOC Viewpoints
+, Viewpoint" 149x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @360: a "Neelum Valley
+, Valley – r" 134x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @360: a "Ratti Gali Lake
+, Lake – r" 130x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @360: a "Sharda
+, Heritage – read m" 66x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @360: a "Taobut
+, Village – read mo" 65x38
+below 44 but >= 24 (meets WCAG 2.5.8) culture.html @360: a "Sharda Peeth
+– Read about " 124x38
+below 44 but >= 24 (meets WCAG 2.5.8) culture.html @360: a "Traditional food
+– Read mo" 147x38
+below 44 but >= 24 (meets WCAG 2.5.8) culture.html @360: a "Handicrafts & traditions
+–" 220x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @360: a "Hiking & trekking
+– Safety" 158x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @360: a "Camping
+– Safety guidance" 84x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @360: a "Photography
+– See Ratti Ga" 121x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @360: a "Seasonal experiences
+– Sea" 205x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @360: a "Nature appreciation
+– See " 185x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @360: a "Local experiences
+– Cultur" 170x38
+below 44 but >= 24 (meets WCAG 2.5.8) plan.html @360: a "Routes & transport
+– Route" 174x38
+below 44 but >= 24 (meets WCAG 2.5.8) plan.html @360: a "Seasonal planning
+– Season" 172x38
+below 44 but >= 24 (meets WCAG 2.5.8) plan.html @360: a "Safety & permits
+– Safety " 154x38
+below 44 but >= 24 (meets WCAG 2.5.8) contact.html @360: input "consent" 28x28
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @360: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @1280: a "Arang Kel
+, Village – read" 91x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @1280: a "Baboon Valley
+, Valley – r" 133x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @1280: a "LOC Viewpoints
+, Viewpoint" 149x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @1280: a "Neelum Valley
+, Valley – r" 134x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @1280: a "Ratti Gali Lake
+, Lake – r" 130x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @1280: a "Sharda
+, Heritage – read m" 66x38
+below 44 but >= 24 (meets WCAG 2.5.8) destinations.html @1280: a "Taobut
+, Village – read mo" 65x38
+below 44 but >= 24 (meets WCAG 2.5.8) culture.html @1280: a "Sharda Peeth
+– Read about " 124x38
+below 44 but >= 24 (meets WCAG 2.5.8) culture.html @1280: a "Traditional food
+– Read mo" 147x38
+below 44 but >= 24 (meets WCAG 2.5.8) culture.html @1280: a "Handicrafts & traditions
+–" 220x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @1280: a "Hiking & trekking
+– Safety" 158x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @1280: a "Camping
+– Safety guidance" 84x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @1280: a "Photography
+– See Ratti Ga" 121x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @1280: a "Seasonal experiences
+– Sea" 205x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @1280: a "Nature appreciation
+– See " 185x38
+below 44 but >= 24 (meets WCAG 2.5.8) adventure.html @1280: a "Local experiences
+– Cultur" 170x38
+below 44 but >= 24 (meets WCAG 2.5.8) plan.html @1280: a "Routes & transport
+– Route" 174x38
+below 44 but >= 24 (meets WCAG 2.5.8) plan.html @1280: a "Seasonal planning
+– Season" 172x38
+below 44 but >= 24 (meets WCAG 2.5.8) plan.html @1280: a "Safety & permits
+– Safety " 154x38
+below 44 but >= 24 (meets WCAG 2.5.8) contact.html @1280: input "consent" 28x28
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+below 44 but >= 24 (meets WCAG 2.5.8) trip.html @1280: input "" 24x24
+Controls measured: 1244; stand-alone controls below 44 px: 60

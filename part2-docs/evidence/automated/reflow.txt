@@ -1,0 +1,107 @@
+Reflow / horizontal scroll and text spacing (DoD-10, 13, 30)
+Generated: 2026-12-06 15:32
+Tool: own script design/source/qa.py (not an official validator)
+
+index.html @ 320px: scrollWidth=320 -> OK
+index.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+destinations.html @ 320px: scrollWidth=320 -> OK
+destinations.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+culture.html @ 320px: scrollWidth=320 -> OK
+culture.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+adventure.html @ 320px: scrollWidth=320 -> OK
+adventure.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+plan.html @ 320px: scrollWidth=320 -> OK
+plan.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+routes.html @ 320px: scrollWidth=320 -> OK
+routes.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+seasons.html @ 320px: scrollWidth=320 -> OK
+seasons.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+safety.html @ 320px: scrollWidth=320 -> OK
+safety.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+contact.html @ 320px: scrollWidth=320 -> OK
+contact.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+trip.html @ 320px: scrollWidth=320 -> OK
+trip.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+destination-neelum.html @ 320px: scrollWidth=320 -> OK
+destination-neelum.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+destination-baboon.html @ 320px: scrollWidth=320 -> OK
+destination-baboon.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+destination-ratti.html @ 320px: scrollWidth=320 -> OK
+destination-ratti.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+destination-sharda.html @ 320px: scrollWidth=320 -> OK
+destination-sharda.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+destination-taobut.html @ 320px: scrollWidth=320 -> OK
+destination-taobut.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+destination-arang.html @ 320px: scrollWidth=320 -> OK
+destination-arang.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+destination-loc.html @ 320px: scrollWidth=320 -> OK
+destination-loc.html @ 320px with WCAG 1.4.12 text spacing: scrollWidth=320, clipped elements=0 -> OK
+index.html @ 360px: scrollWidth=360 -> OK
+destinations.html @ 360px: scrollWidth=360 -> OK
+culture.html @ 360px: scrollWidth=360 -> OK
+adventure.html @ 360px: scrollWidth=360 -> OK
+plan.html @ 360px: scrollWidth=360 -> OK
+routes.html @ 360px: scrollWidth=360 -> OK
+seasons.html @ 360px: scrollWidth=360 -> OK
+safety.html @ 360px: scrollWidth=360 -> OK
+contact.html @ 360px: scrollWidth=360 -> OK
+trip.html @ 360px: scrollWidth=360 -> OK
+destination-neelum.html @ 360px: scrollWidth=360 -> OK
+destination-baboon.html @ 360px: scrollWidth=360 -> OK
+destination-ratti.html @ 360px: scrollWidth=360 -> OK
+destination-sharda.html @ 360px: scrollWidth=360 -> OK
+destination-taobut.html @ 360px: scrollWidth=360 -> OK
+destination-arang.html @ 360px: scrollWidth=360 -> OK
+destination-loc.html @ 360px: scrollWidth=360 -> OK
+index.html @ 768px: scrollWidth=768 -> OK
+destinations.html @ 768px: scrollWidth=768 -> OK
+culture.html @ 768px: scrollWidth=768 -> OK
+adventure.html @ 768px: scrollWidth=768 -> OK
+plan.html @ 768px: scrollWidth=768 -> OK
+routes.html @ 768px: scrollWidth=768 -> OK
+seasons.html @ 768px: scrollWidth=768 -> OK
+safety.html @ 768px: scrollWidth=768 -> OK
+contact.html @ 768px: scrollWidth=768 -> OK
+trip.html @ 768px: scrollWidth=768 -> OK
+destination-neelum.html @ 768px: scrollWidth=768 -> OK
+destination-baboon.html @ 768px: scrollWidth=768 -> OK
+destination-ratti.html @ 768px: scrollWidth=768 -> OK
+destination-sharda.html @ 768px: scrollWidth=768 -> OK
+destination-taobut.html @ 768px: scrollWidth=768 -> OK
+destination-arang.html @ 768px: scrollWidth=768 -> OK
+destination-loc.html @ 768px: scrollWidth=768 -> OK
+index.html @ 1280px: scrollWidth=1280 -> OK
+index.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+destinations.html @ 1280px: scrollWidth=1280 -> OK
+destinations.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+culture.html @ 1280px: scrollWidth=1280 -> OK
+culture.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+adventure.html @ 1280px: scrollWidth=1280 -> OK
+adventure.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+plan.html @ 1280px: scrollWidth=1280 -> OK
+plan.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+routes.html @ 1280px: scrollWidth=1280 -> OK
+routes.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+seasons.html @ 1280px: scrollWidth=1280 -> OK
+seasons.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+safety.html @ 1280px: scrollWidth=1280 -> OK
+safety.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+contact.html @ 1280px: scrollWidth=1280 -> OK
+contact.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+trip.html @ 1280px: scrollWidth=1280 -> OK
+trip.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+destination-neelum.html @ 1280px: scrollWidth=1280 -> OK
+destination-neelum.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+destination-baboon.html @ 1280px: scrollWidth=1280 -> OK
+destination-baboon.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+destination-ratti.html @ 1280px: scrollWidth=1280 -> OK
+destination-ratti.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+destination-sharda.html @ 1280px: scrollWidth=1280 -> OK
+destination-sharda.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+destination-taobut.html @ 1280px: scrollWidth=1280 -> OK
+destination-taobut.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+destination-arang.html @ 1280px: scrollWidth=1280 -> OK
+destination-arang.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+destination-loc.html @ 1280px: scrollWidth=1280 -> OK
+destination-loc.html @ 1280px with WCAG 1.4.12 text spacing: scrollWidth=1280, clipped elements=0 -> OK
+Pages/widths with horizontal scroll: 0

@@ -1,0 +1,38 @@
+Local lab proxy: load timing, layout shift, long tasks (DoD-66). Chromium via Playwright, no throttling, local server. NOT Lighthouse.
+Generated: 2026-12-06 15:32
+Tool: own script design/source/qa.py (not an official validator)
+
+index.html @ 360px: DCL 81 ms | load 81 ms | LCP 1028 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 239 KB
+destinations.html @ 360px: DCL 48 ms | load 49 ms | LCP 48 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 32 KB
+culture.html @ 360px: DCL 51 ms | load 51 ms | LCP 56 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 58 KB
+adventure.html @ 360px: DCL 73 ms | load 73 ms | LCP 60 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 97 KB
+plan.html @ 360px: DCL 55 ms | load 55 ms | LCP 52 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 51 KB
+routes.html @ 360px: DCL 43 ms | load 43 ms | LCP 48 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 13 KB
+seasons.html @ 360px: DCL 53 ms | load 53 ms | LCP 76 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 30 KB
+safety.html @ 360px: DCL 63 ms | load 63 ms | LCP 68 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 13 KB
+contact.html @ 360px: DCL 77 ms | load 77 ms | LCP 76 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 17 KB
+trip.html @ 360px: DCL 45 ms | load 46 ms | LCP 48 ms | CLS 0.0101 | TBT-proxy 0 ms | resources transferred 22 KB
+destination-neelum.html @ 360px: DCL 60 ms | load 60 ms | LCP 56 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 169 KB
+destination-baboon.html @ 360px: DCL 52 ms | load 52 ms | LCP 48 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 87 KB
+destination-ratti.html @ 360px: DCL 55 ms | load 55 ms | LCP 52 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 90 KB
+destination-sharda.html @ 360px: DCL 55 ms | load 55 ms | LCP 56 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 122 KB
+destination-taobut.html @ 360px: DCL 49 ms | load 50 ms | LCP 64 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 128 KB
+destination-arang.html @ 360px: DCL 62 ms | load 62 ms | LCP 68 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 110 KB
+destination-loc.html @ 360px: DCL 55 ms | load 55 ms | LCP 44 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 122 KB
+index.html @ 1280px: DCL 59 ms | load 59 ms | LCP 100 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 21 KB
+destinations.html @ 1280px: DCL 83 ms | load 83 ms | LCP 100 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 21 KB
+culture.html @ 1280px: DCL 59 ms | load 60 ms | LCP 72 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 13 KB
+adventure.html @ 1280px: DCL 54 ms | load 55 ms | LCP 104 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 13 KB
+plan.html @ 1280px: DCL 46 ms | load 47 ms | LCP 68 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 13 KB
+routes.html @ 1280px: DCL 41 ms | load 41 ms | LCP 56 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 13 KB
+seasons.html @ 1280px: DCL 50 ms | load 51 ms | LCP 68 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 20 KB
+safety.html @ 1280px: DCL 41 ms | load 41 ms | LCP 60 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 13 KB
+contact.html @ 1280px: DCL 41 ms | load 41 ms | LCP 52 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 17 KB
+trip.html @ 1280px: DCL 43 ms | load 44 ms | LCP 76 ms | CLS 0.0084 | TBT-proxy 0 ms | resources transferred 22 KB
+destination-neelum.html @ 1280px: DCL 49 ms | load 49 ms | LCP 80 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 20 KB
+destination-baboon.html @ 1280px: DCL 52 ms | load 54 ms | LCP 76 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 20 KB
+destination-ratti.html @ 1280px: DCL 50 ms | load 50 ms | LCP 76 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 20 KB
+destination-sharda.html @ 1280px: DCL 41 ms | load 42 ms | LCP 84 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 20 KB
+destination-taobut.html @ 1280px: DCL 46 ms | load 46 ms | LCP 84 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 20 KB
+destination-arang.html @ 1280px: DCL 55 ms | load 56 ms | LCP 104 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 20 KB
+destination-loc.html @ 1280px: DCL 47 ms | load 47 ms | LCP 80 ms | CLS 0 | TBT-proxy 0 ms | resources transferred 20 KB

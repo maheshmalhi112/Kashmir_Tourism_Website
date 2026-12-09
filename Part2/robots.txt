@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maheshmalhi112.github.io/Kashmir_Tourism_Website/Part2/sitemap.xml
